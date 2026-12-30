@@ -77,10 +77,9 @@ def table3():
 def table4():
     s, c = rd("leakage_scenarios.csv"), rd("leakage_controls.csv")
     ref = s.acc.iloc[0]
-    control = {}
-    for label, prefix in (("Near-identical", "Control: 6298"), ("10-of-11", "Control: 20678"),
-                          ("Confident learning", "Control: 10292")):
-        control[label] = c[c.scenario.str.startswith(prefix)].acc.iloc[0]
+    # random-removal controls are stored in the order of the cleaning scenarios
+    labels = ("Near-identical", "10-of-11", "Confident learning")
+    control = dict(zip(labels, c[c.scenario.str.startswith("Control")].acc, strict=True))
     rows = []
     for x in pd.concat([s.iloc[:1], c.iloc[:1], s.iloc[1:]]).itertuples():
         rc = next((v for k, v in control.items() if x.scenario.startswith(k)), None)

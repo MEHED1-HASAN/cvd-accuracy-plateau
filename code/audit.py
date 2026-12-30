@@ -884,6 +884,7 @@ def stage_leak2():
     bp = R.load_params()
     cbp = bp["CatBoost"]["params"]
     lk = pd.read_csv(res("leakage_scenarios.csv"))
+    n_conflict = pd.read_csv(res("conflict_nulls.csv")).set_index("rule")["obs_conflict_n"]
     rows = []
     Xtr, Xte, ytr, yte = R.split()
     Xall = pd.concat([Xtr, Xte])
@@ -901,9 +902,9 @@ def stage_leak2():
         if not ("removed before the split" in scen or scen.startswith("Confident learning")):
             continue
         if scen.startswith("Near"):
-            nrem = 6298
+            nrem = int(n_conflict["Near-identical"])
         elif scen.startswith("10-of"):
-            nrem = 20678
+            nrem = int(n_conflict["At least 10 of 11"])
         else:
             nrem = int(round(float(scen.split("(")[1].split("%")[0]) / 100 * len(yall)))
         accs = []
