@@ -1,0 +1,24 @@
+,0
+near_shared_n,2019.0
+acc_shared,0.6924219910846954
+acc_not_shared,0.7389227911912974
+prev_raw,0.4997
+prev_kept,0.4947242625626676
+prev_removed,0.7463872832369942
+removed_frac,0.019771428571428572
+tost_MLP,0.1906863490991054
+acc_MLP,0.7283505928260543
+tost_LR + pairwise interactions,0.4888029684568518
+acc_LR + pairwise interactions,0.7269248086447546
+tost_Spline GAM (additive LR),0.3371517269741308
+acc_Spline GAM (additive LR),0.7276752213717544
+tost_LogReg (default),0.6293667312194856
+acc_LogReg (default),0.7262494371904548
+cl_removed,10275.0
+cl_n_test,11311.0
+cl_prev_test,0.477676598001945
+cl_acc_05,0.8656175404473522
+cl_auc,0.9592666396499049
+cl_best_acc,0.8661479975245336
+cl_best_thr,0.49
+cl_frac_extreme,0.6319511979488993

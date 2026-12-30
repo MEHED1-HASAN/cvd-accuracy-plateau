@@ -1,0 +1,41 @@
+model,tier,acc
+LogReg,No mixed training neighbourhood,0.7585981002292826
+LogReg,Mixed only at 9 of 11,0.72556802627977
+LogReg,"Mixed at 10 of 11, not near-identical",0.7058575642646439
+LogReg,Mixed near-identical neighbourhood,0.6346801346801347
+KNN,No mixed training neighbourhood,0.7510645266950541
+KNN,Mixed only at 9 of 11,0.7270736381056666
+KNN,"Mixed at 10 of 11, not near-identical",0.7029077117572693
+KNN,Mixed near-identical neighbourhood,0.6380471380471381
+RandomForest,No mixed training neighbourhood,0.7556501801506714
+RandomForest,Mixed only at 9 of 11,0.7310429783739393
+RandomForest,"Mixed at 10 of 11, not near-identical",0.7079646017699115
+RandomForest,Mixed near-identical neighbourhood,0.6481481481481481
+ExtraTrees,No mixed training neighbourhood,0.7582705535538814
+ExtraTrees,Mixed only at 9 of 11,0.7317273473857103
+ExtraTrees,"Mixed at 10 of 11, not near-identical",0.7041719342604298
+ExtraTrees,Mixed near-identical neighbourhood,0.6430976430976431
+HistGB,No mixed training neighbourhood,0.7595807402554864
+HistGB,Mixed only at 9 of 11,0.7348754448398577
+HistGB,"Mixed at 10 of 11, not near-identical",0.7024863042562157
+HistGB,Mixed near-identical neighbourhood,0.6515151515151515
+XGBoost,No mixed training neighbourhood,0.7592531935800851
+XGBoost,Mixed only at 9 of 11,0.7332329592116069
+XGBoost,"Mixed at 10 of 11, not near-identical",0.7050147492625368
+XGBoost,Mixed near-identical neighbourhood,0.6515151515151515
+LightGBM,No mixed training neighbourhood,0.7579430068784802
+LightGBM,Mixed only at 9 of 11,0.7328223378045442
+LightGBM,"Mixed at 10 of 11, not near-identical",0.7071217867678045
+LightGBM,Mixed near-identical neighbourhood,0.6464646464646465
+CatBoost,No mixed training neighbourhood,0.7631837536849001
+CatBoost,Mixed only at 9 of 11,0.7337804544210238
+CatBoost,"Mixed at 10 of 11, not near-identical",0.7062789717656974
+CatBoost,Mixed near-identical neighbourhood,0.6498316498316499
+Voting(3 GBMs),No mixed training neighbourhood,0.7599082869308876
+Voting(3 GBMs),Mixed only at 9 of 11,0.7340542020257322
+Voting(3 GBMs),"Mixed at 10 of 11, not near-identical",0.7050147492625368
+Voting(3 GBMs),Mixed near-identical neighbourhood,0.6481481481481481
+Stacking(3 GBMs+LR),No mixed training neighbourhood,0.7612184736324926
+Stacking(3 GBMs+LR),Mixed only at 9 of 11,0.7346016972351492
+Stacking(3 GBMs+LR),"Mixed at 10 of 11, not near-identical",0.7041719342604298
+Stacking(3 GBMs+LR),Mixed near-identical neighbourhood,0.6481481481481481

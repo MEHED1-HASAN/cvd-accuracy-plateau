@@ -1,0 +1,13 @@
+variable,unit,coding,distinct,summary,neg,pos
+age,days (analysed in years),continuous,8064,53.3 (6.8),51.7,55.0
+gender,--,"1 = female, 2 = male",2,"1: 65.1%, 2: 34.9%",,
+height,cm,integer,80,164.4 (7.9),164.5,164.3
+weight,kg,continuous,267,74.1 (14.2),71.6,76.7
+ap_hi,mmHg,integer,108,126.7 (16.7),119.6,133.9
+ap_lo,mmHg,integer,82,81.3 (9.5),78.1,84.6
+cholesterol,--,"1 normal, 2 above, 3 well above normal",3,"1: 75.0%, 2: 13.5%, 3: 11.5%",,
+gluc,--,"1 normal, 2 above, 3 well above normal",3,"1: 85.0%, 2: 7.4%, 3: 7.6%",,
+smoke,--,"binary, self-reported",2,"0: 91.2%, 1: 8.8%",,
+alco,--,"binary, self-reported",2,"0: 94.7%, 1: 5.3%",,
+active,--,"binary, self-reported",2,"0: 19.7%, 1: 80.3%",,
+cardio,--,binary outcome,2,"0: 50.5%, 1: 49.5%",,

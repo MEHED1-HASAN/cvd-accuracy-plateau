@@ -1,0 +1,29 @@
+===== cvdiag =====
+    fold 1/5 done
+    fold 2/5 done
+    fold 3/5 done
+    fold 4/5 done
+    fold 5/5 done
+               setting  max_depth  train_mean  train_sd  val_mean  val_sd    rounds
+depth 16 unregularised         16      0.9971    0.0002    0.6892  0.0049 1000.0000
+         early stopped          1      0.7312    0.0007    0.7305  0.0035 2157.0000
+         early stopped          2      0.7360    0.0008    0.7339  0.0044 1322.0000
+         early stopped          3      0.7385    0.0010    0.7349  0.0040  928.0000
+         early stopped          4      0.7397    0.0014    0.7345  0.0042  880.0000
+         early stopped          5      0.7415    0.0014    0.7344  0.0039  521.0000
+         early stopped          6      0.7436    0.0013    0.7342  0.0037  513.0000
+         early stopped          8      0.7474    0.0010    0.7342  0.0044  457.0000
+         early stopped         10      0.7494    0.0013    0.7339  0.0044  590.0000
+         early stopped         12      0.7502    0.0013    0.7340  0.0038  457.0000
+ fraction    n_train  train_mean  train_sd  val_mean  val_sd
+   0.0500  2129.6000      0.7464    0.0054    0.7265  0.0031
+   0.1000  4259.4000      0.7492    0.0053    0.7294  0.0036
+   0.2000  8519.6000      0.7456    0.0031    0.7326  0.0044
+   0.3000 12779.4000      0.7442    0.0027    0.7326  0.0036
+   0.5000 21299.6000      0.7438    0.0018    0.7337  0.0026
+   0.7000 29819.2000      0.7426    0.0029    0.7350  0.0037
+   1.0000 42599.6000      0.7415    0.0014    0.7344  0.0039
+                          model  rounds  train_acc    acc  precision  recall  specificity    npv     f1    auc  delta_vs_cb_pp  p_mcnemar
+   XGBoost, CV-selected depth 3    1677     0.7379 0.7320     0.7517  0.6802       0.7821 0.7161 0.7142 0.7966          0.0075     1.0000
+XGBoost, depth 16 unregularised    1000     0.9962 0.6887     0.6869  0.6760       0.7011 0.6905 0.6814 0.7491         -4.3149     0.0000
+    [cvdiag] 271s

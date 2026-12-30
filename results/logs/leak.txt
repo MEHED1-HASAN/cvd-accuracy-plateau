@@ -1,0 +1,18 @@
+===== leak =====
+    Correct protocol (reference): 0.7319
+    Cleaning and scaling fitted before the split: 0.7434
+    test-set selection: 0.7338 (LightGBM trial 1), +threshold 0.7340
+    Near-identical conflicting records removed before the split: 0.7507
+    10-of-11 conflicting records removed before the split: 0.7701
+    Confident learning on all data before the split (15.0% removed): 0.8656
+                                                       scenario  n_test    acc    auc           detail  inflation_pp
+                                   Correct protocol (reference)   13326 0.7319 0.7966              NaN        0.0000
+                   Cleaning and scaling fitted before the split   13318 0.7434 0.8084              NaN        1.1552
+              Best of 136 configurations chosen on the test set   13326 0.7338 0.7955 LightGBM trial 1        0.1951
+          ... plus decision threshold optimised on the test set   13326 0.7340 0.7955  threshold 0.499        0.2101
+    Near-identical conflicting records removed before the split   12062 0.7507 0.8209              NaN        1.8827
+          10-of-11 conflicting records removed before the split    9289 0.7701 0.8409              NaN        3.8173
+Confident learning on all data before the split (15.0% removed)   11311 0.8656 0.9593              NaN       13.3740
+             Resubstitution (training) accuracy, tuned CatBoost   53273 0.7417    NaN              NaN        0.9868
+        Resubstitution accuracy, unregularised depth-16 XGBoost   53273 0.9962    NaN              NaN       26.4312
+    [leak] 490s

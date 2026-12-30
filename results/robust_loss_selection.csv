@@ -1,0 +1,9 @@
+family,config,val_auc,rounds
+XGB cross-entropy (same protocol),CE,0.80649391877592,577
+XGB symmetric CE,"alpha=1.0, beta=0.5",0.8063826667248786,472
+XGB symmetric CE,"alpha=1.0, beta=1.0",0.8062593252516606,685
+XGB symmetric CE,"alpha=0.5, beta=1.0",0.8064143831037061,708
+XGB symmetric CE,"alpha=0.1, beta=1.0",0.805934330258737,904
+XGB generalised CE,q=0.3,0.8066236720479442,965
+XGB generalised CE,q=0.5,0.806492058864816,629
+XGB generalised CE,q=0.7,0.8055717944285286,2441

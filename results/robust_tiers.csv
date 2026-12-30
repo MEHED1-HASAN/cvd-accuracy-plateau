@@ -1,0 +1,46 @@
+tier,n,pct_test,majority_baseline,model,acc,p_acc_gt_baseline
+outside every 9-of-11 conflict,2327,17.462104157286507,,CatBoost (tuned baseline),0.8336914482165879,
+outside every 9-of-11 conflict,2327,17.462104157286507,,CatBoost + confident-learning pruning,0.8276751181779115,
+outside every 9-of-11 conflict,2327,17.462104157286507,,XGB cross-entropy (same protocol) [CE],0.8311130210571551,
+outside every 9-of-11 conflict,2327,17.462104157286507,,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.832831972496777,
+outside every 9-of-11 conflict,2327,17.462104157286507,,XGB generalised CE [q=0.3],0.8306832831972497,
+"in 9-of-11, not 10-of-11",6840,51.32823052678973,0.7057937162092479,CatBoost (tuned baseline),0.7486842105263158,1.5175375476082988e-15
+"in 9-of-11, not 10-of-11",6840,51.32823052678973,0.7057937162092479,CatBoost + confident-learning pruning,0.7470760233918129,1.6202856266047294e-14
+"in 9-of-11, not 10-of-11",6840,51.32823052678973,0.7057937162092479,XGB cross-entropy (same protocol) [CE],0.748391812865497,2.3502787105900713e-15
+"in 9-of-11, not 10-of-11",6840,51.32823052678973,0.7057937162092479,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.7464912280701754,3.7465616584853565e-14
+"in 9-of-11, not 10-of-11",6840,51.32823052678973,0.7057937162092479,XGB generalised CE [q=0.3],0.7476608187134502,6.9223607713856e-15
+"in 10-of-11, not exact",4153,31.164640552303766,0.6606922396975486,CatBoost (tuned baseline),0.6474837466891403,0.9648731240080181
+"in 10-of-11, not exact",4153,31.164640552303766,0.6606922396975486,CatBoost + confident-learning pruning,0.6438718998314471,0.9892326685205542
+"in 10-of-11, not exact",4153,31.164640552303766,0.6606922396975486,XGB cross-entropy (same protocol) [CE],0.6472429568986275,0.9673239712580433
+"in 10-of-11, not exact",4153,31.164640552303766,0.6606922396975486,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.6467613773176017,0.9718027057701824
+"in 10-of-11, not exact",4153,31.164640552303766,0.6606922396975486,XGB generalised CE [q=0.3],0.6453166385745245,0.982279643551654
+in exact (11-of-11) conflict,6,0.045024763619991,0.5,CatBoost (tuned baseline),0.5,
+in exact (11-of-11) conflict,6,0.045024763619991,0.5,CatBoost + confident-learning pruning,0.5,
+in exact (11-of-11) conflict,6,0.045024763619991,0.5,XGB cross-entropy (same protocol) [CE],0.5,
+in exact (11-of-11) conflict,6,0.045024763619991,0.5,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.5,
+in exact (11-of-11) conflict,6,0.045024763619991,0.5,XGB generalised CE [q=0.3],0.5,
+outside 10-of-11 conflicts,9167,68.79033468407624,,CatBoost (tuned baseline),0.7702628995309262,
+outside 10-of-11 conflicts,9167,68.79033468407624,,CatBoost + confident-learning pruning,0.767535725973601,
+outside 10-of-11 conflicts,9167,68.79033468407624,,XGB cross-entropy (same protocol) [CE],0.7693902039925821,
+outside 10-of-11 conflicts,9167,68.79033468407624,,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.768408421511945,
+outside 10-of-11 conflicts,9167,68.79033468407624,,XGB generalised CE [q=0.3],0.7687356823388241,
+in 10-of-11 conflict (incl. exact),4159,31.209665315923758,0.6606649843603355,CatBoost (tuned baseline),0.6472709786006251,0.9668677085627198
+in 10-of-11 conflict (incl. exact),4159,31.209665315923758,0.6606649843603355,CatBoost + confident-learning pruning,0.6436643423899976,0.9899489179694847
+in 10-of-11 conflict (incl. exact),4159,31.209665315923758,0.6606649843603355,XGB cross-entropy (same protocol) [CE],0.6470305361865833,0.96920069311841
+in 10-of-11 conflict (incl. exact),4159,31.209665315923758,0.6606649843603355,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.6465496513584996,0.9734589398944148
+in 10-of-11 conflict (incl. exact),4159,31.209665315923758,0.6606649843603355,XGB generalised CE [q=0.3],0.6451069968742487,0.9833896165493559
+outside near-identical conflicts,12039,90.34218820351194,,CatBoost (tuned baseline),0.7513082481933715,
+outside near-identical conflicts,12039,90.34218820351194,,CatBoost + confident-learning pruning,0.7482349032311654,
+outside near-identical conflicts,12039,90.34218820351194,,XGB cross-entropy (same protocol) [CE],0.7506437411745162,
+outside near-identical conflicts,12039,90.34218820351194,,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.7493977905141623,
+outside near-identical conflicts,12039,90.34218820351194,,XGB generalised CE [q=0.3],0.74973004402359,
+in near-identical (tolerance) conflict,1287,9.657811796488069,0.6122962892206171,CatBoost (tuned baseline),0.5501165501165501,0.9999975660436135
+in near-identical (tolerance) conflict,1287,9.657811796488069,0.6122962892206171,CatBoost + confident-learning pruning,0.5477855477855478,0.9999989281435008
+in near-identical (tolerance) conflict,1287,9.657811796488069,0.6122962892206171,XGB cross-entropy (same protocol) [CE],0.5493395493395493,0.9999981426298794
+in near-identical (tolerance) conflict,1287,9.657811796488069,0.6122962892206171,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.5524475524475524,0.9999946210548857
+in near-identical (tolerance) conflict,1287,9.657811796488069,0.6122962892206171,XGB generalised CE [q=0.3],0.5470085470085471,0.9999991894347374
+overall,13326,100.0,,CatBoost (tuned baseline),0.7318775326429536,
+overall,13326,100.0,,CatBoost + confident-learning pruning,0.7288758817349542,
+overall,13326,100.0,,XGB cross-entropy (same protocol) [CE],0.7312021611886538,
+overall,13326,100.0,,"XGB symmetric CE [alpha=0.5, beta=1.0]",0.730376707188954,
+overall,13326,100.0,,XGB generalised CE [q=0.3],0.730151583370854,

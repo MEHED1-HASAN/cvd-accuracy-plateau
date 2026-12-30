@@ -1,0 +1,5 @@
+scenario,n_test,acc,auc,acc_sd,inflation_pp
+Cleaning and scaling fitted on train+test (same split),13325,0.7319324577861164,0.7964458841472346,,0.005492514316274288
+Control: 6298 random records removed before the split (3 reps),12111,0.7303826809792499,,0.005054737313073962,-0.1494851663703778
+Control: 20678 random records removed before the split (3 reps),9323,0.7282171120760222,,0.004083174492293624,-0.36604205669313883
+Control: 10292 random records removed before the split (3 reps),11357,0.7315347747746751,,0.003220166299627841,-0.03427578682785315

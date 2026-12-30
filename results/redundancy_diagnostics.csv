@@ -1,0 +1,25 @@
+metric,value
+rows,68616.0
+exact-duplicate rows,82.0
+distinct values: age,8064.0
+distinct values: gender,2.0
+distinct values: height,80.0
+distinct values: weight,267.0
+distinct values: ap_hi,108.0
+distinct values: ap_lo,82.0
+distinct values: cholesterol,3.0
+distinct values: gluc,3.0
+distinct values: smoke,2.0
+distinct values: alco,2.0
+distinct values: active,2.0
+ap_hi values ending in 0 (%),97.05608021452723
+ap_lo values ending in 0 (%),97.10271656756441
+integer weights (%),99.72601142590649
+observed rows matching another row on >=10/11 (%),42.31957560918736
+observed rows matching another row on >=9/11 (%),89.71376938323424
+column-permutation null: rows matching on >=10/11 (%),25.506878862072988
+column-permutation null: rows matching on >=9/11 (%),87.81304651976215
+observed >=10/11 conflict rows (%),30.135828378220825
+label-permutation null: >=10/11 conflict rows (%),34.04920135245423
+observed >=10/11 mean majority share (%),65.98720056743078
+label-permutation null: >=10/11 mean majority share (%),60.046647416806124

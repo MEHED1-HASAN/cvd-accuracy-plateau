@@ -1,0 +1,10 @@
+===== leak2 =====
+    Control: 6298 random records removed before the split (3 reps): 0.7304
+    Control: 20678 random records removed before the split (3 reps): 0.7282
+    Control: 10292 random records removed before the split (3 reps): 0.7315
+                                                       scenario  n_test    acc    auc  acc_sd  inflation_pp
+         Cleaning and scaling fitted on train+test (same split)   13325 0.7319 0.7964     NaN        0.0055
+ Control: 6298 random records removed before the split (3 reps)   12111 0.7304    NaN  0.0051       -0.1495
+Control: 20678 random records removed before the split (3 reps)    9323 0.7282    NaN  0.0041       -0.3660
+Control: 10292 random records removed before the split (3 reps)   11357 0.7315    NaN  0.0032       -0.0343
+    [leak2] 84s

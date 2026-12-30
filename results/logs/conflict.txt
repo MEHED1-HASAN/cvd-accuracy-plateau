@@ -1,0 +1,47 @@
+===== conflict =====
+    observed scan 4.8s
+    permutation 10/50
+    permutation 20/50
+    permutation 30/50
+    permutation 40/50
+    permutation 50/50
+                                      0               1                  2                 3
+rule                     Exact (all 11)  Near-identical  At least 10 of 11  At least 9 of 11
+obs_conflict_pct               0.049551        9.178617          30.135828         81.408126
+obs_conflict_n                       34            6298              20678             55859
+obs_match_pct                  0.119506       16.200303          42.319576         89.713769
+share_incl_mean                    50.0       61.754798          66.040538         70.324661
+loo_vote_acc_conflict               0.0       32.954906           50.01209         66.775273
+attribute_conflict_mean        0.005655        2.448671          17.322111         82.109683
+attribute_conflict_sd          0.003789         0.09518           0.151007           0.11757
+attribute_match_mean           0.011368        4.535152          25.475137         87.875015
+attribute_match_sd             0.005373        0.109207            0.18179          0.102539
+attribute_conflict_p_ge        0.019608        0.019608           0.019608               1.0
+attribute_conflict_p_le             1.0             1.0                1.0          0.019608
+attribute_match_p_ge           0.019608        0.019608           0.019608          0.019608
+attribute_match_p_le                1.0             1.0                1.0               1.0
+outcome_conflict_mean          0.060919       11.129154          34.106797          85.64947
+outcome_conflict_sd             0.00977        0.083825           0.122936          0.067466
+outcome_match_mean             0.119506       16.200303          42.319576         89.713769
+outcome_match_sd                    0.0             0.0                0.0               0.0
+outcome_conflict_p_ge          0.921569             1.0                1.0               1.0
+outcome_conflict_p_le          0.196078        0.019608           0.019608          0.019608
+outcome_match_p_ge                  1.0             1.0                1.0               1.0
+outcome_match_p_le                  1.0             1.0                1.0               1.0
+    CatBoost test accuracy 0.7319, errors 3573
+                        tier    n  pct_test    acc  errors  pct_of_errors  base_incl  p_poibin  base_loo
+  No conflict under any rule 2327     17.46 0.8337     387          10.83        NaN       NaN       NaN
+       9-of-11 conflict only 6840     51.33 0.7487    1719          48.11     0.7136 1.791e-11    0.6912
+10-of-11, not near-identical 2872     21.55 0.6908     888          24.85     0.6576 0.0001023    0.5054
+     Near-identical conflict 1287     9.658 0.5501     579           16.2     0.6138 1.931e-06    0.3081
+                                 tier    n  pct_test    acc  errors  pct_of_errors  n_with_neighbours  vote_acc_with_neighbours  cb_acc_with_neighbours  p_mcnemar_cb_vs_vote  mean_minority_share  median_neighbours
+      No mixed training neighbourhood 3053     22.91 0.7632     723          20.24               1673                    0.7125                  0.7759             7.424e-11                    0                  1
+                Mixed only at 9 of 11 7306     54.83 0.7338    1945          54.44               7306                     0.696                  0.7338             1.191e-16                28.95                 26
+Mixed at 10 of 11, not near-identical 2373     17.81 0.7063     697          19.51               2373                    0.6287                  0.7063             1.788e-14                33.04                  7
+   Mixed near-identical neighbourhood  594     4.457 0.6498     208          5.821                594                    0.5522                  0.6498             9.686e-06                37.01                  4
+    perfect on near-identical tier -> 77.53%
+tolerance  tol_age  tol_height  tol_weight  tol_ap_hi  tol_ap_lo  conflict_pct_all  share_incl  test_own_n  cb_acc_own  test_lf_n  cb_acc_lf
+   strict      182           1           1          0          0             6.743       60.66         949      0.5258        383     0.6371
+  default      365           2           2          5          5             9.179       61.75        1287      0.5501        594     0.6498
+    loose      730           5           5         10         10             13.38       63.17        1878       0.574       1028     0.6615
+    [conflict] 478s

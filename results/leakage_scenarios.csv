@@ -1,0 +1,10 @@
+scenario,n_test,acc,auc,detail,inflation_pp
+Correct protocol (reference),13326,0.7318775326429536,0.796607515146108,,0.0
+Cleaning and scaling fitted before the split,13318,0.7434299444361016,0.8083548160775739,,1.155241179314792
+Best of 136 configurations chosen on the test set,13326,0.7338286057331532,0.7955127462069816,LightGBM trial 1,0.19510730901995954
+... plus decision threshold optimised on the test set,13326,0.7339786882785532,0.7955127462069816,threshold 0.499,0.21011556355995387
+Near-identical conflicting records removed before the split,12062,0.7507046924224838,0.820909705728869,,1.88271597795302
+10-of-11 conflicting records removed before the split,9289,0.7700505974808913,0.840920430349981,,3.81730648379377
+Confident learning on all data before the split (15.0% removed),11311,0.8656175404473522,0.9592666396499049,,13.374000780439854
+"Resubstitution (training) accuracy, tuned CatBoost",53273,0.7417453494265388,,,0.986781678358517
+"Resubstitution accuracy, unregularised depth-16 XGBoost",53273,0.9961894393032118,,,26.431190666025817

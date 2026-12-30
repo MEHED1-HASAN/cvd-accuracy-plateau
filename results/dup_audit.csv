@@ -1,0 +1,5 @@
+rule,test_with_train_match,pct_test,with_same_outcome_match,with_opposite_outcome_match
+Exact (all 11),13,0.09755365450998049,9,4
+Near-identical,2019,15.15083295812697,1507,1106
+At least 10 of 11,5435,40.78493171244184,4548,3854
+At least 9 of 11,11946,89.64430436740207,11465,10754
